@@ -32,7 +32,7 @@
 ## 7. Siap dijadikan notebook (reproducible)
 Hasil akhir dikumpulkan sebagai **maksimal 2 notebook**: notebook model (melatih) dan notebook submission (prediksi + CSV, tanpa latih ulang). Model wajib reproducible. Karena itu setiap skrip:
 - Mudah ditempel ke sel notebook: pengaturan di atas file, lalu fungsi, lalu bagian utama.
-- Tanpa dependensi antar-file yang rumit. Paling jauh mengimpor `kode_inti_task4.py` (yang nanti ditempel utuh ke sel pertama notebook).
+- Tanpa dependensi antar-file yang rumit. Paling jauh mengimpor file bersama di akar repo (`kode_inti_task4.py`, `korupsi.py`), yang nanti ditempel utuh ke sel pertama notebook.
 - Seed tetap lewat **satu** fungsi `atur_seed`, dipanggil di awal dan dipakai untuk DataLoader:
 
 ```python
@@ -57,3 +57,15 @@ def worker_init(i):   # fungsi bernama di tingkat modul (lambda tidak bisa di-pi
 ```
 
 - Catat versi library di awal output (python, torch, torchvision, transformers, albumentations, numpy, dll.), dan catat tabel bobot pretrained (nama, URL, versi, lisensi, modifikasi).
+
+## 8. Struktur repo
+- **File bersama** ada di akar repo: `kode_inti_task4.py`, `split_holdout.csv`, `korupsi.py`, `buat_val_mirip_uji.py`, dan `strategi_task4_v4.md`.
+- **File khusus pipeline** ada di folder pemiliknya: `fahmi/` (Pipeline C), `hafizh/` (Pipeline A), dan `seno/` (Pipeline B).
+- Skrip di folder pipeline (mis. `fahmi/`) mengimpor file bersama dengan:
+
+```python
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+```
+
+- Jangan mengubah file bersama tanpa memberi tahu tim.

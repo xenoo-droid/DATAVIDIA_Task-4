@@ -24,12 +24,21 @@ Fahmi juga menyiapkan fondasi bersama (split holdout, `val_mirip_uji`, `korupsi.
 
 ## Daftar file
 
+File bersama ada di akar repo. File khusus pipeline ada di folder pemiliknya. Lihat `CLAUDE.md` bagian 8.
+
 | File | Isi |
 |---|---|
 | `README.md` | ringkasan proyek (file ini) |
 | `CLAUDE.md` | aturan kerja untuk Claude Code dan tim |
 | `strategi_task4_v4.md` | strategi final: fakta dataset, larangan, resep pipeline, jadwal |
 | `kode_inti_task4.py` | kode bersama: `baca_gambar`, RLE, `rakit_panoptic`, ensemble, format kandidat F5, PQ lokal, `cek_submission` (jalankan langsung untuk uji) |
+| `buat_split.py` | F1: membuat `split_holdout.csv` (seed 42, stratifikasi jumlah segmen dan ada/tidaknya Gama, pasangan duplikat di train) |
+| `split_holdout.csv` | F1: `image_id,split`, berisi 242 train dan 60 holdout |
+| `korupsi.py` | F3: fungsi pengrusakan gambar bersama (belum dibuat) |
+| `buat_val_mirip_uji.py` | F2: membuat `val_mirip_uji/` dari 60 gambar holdout (belum dibuat) |
+| `fahmi/` | Pipeline C (RF-DETR-Seg + model Alfa bersama) dan skrip ensemble. Lihat `fahmi/README.md` |
+| `hafizh/` | Pipeline A (Mask2Former Swin-L) (belum dibuat) |
+| `seno/` | Pipeline B (Mask2Former Swin-B) (belum dibuat) |
 | `.gitignore` | data gambar, bobot, kandidat, dan submission tidak masuk repo |
 
 Data (`dataset/`, `val_mirip_uji/`, kandidat, peta Alfa) dan bobot model disimpan di luar repo (Kaggle Dataset / Drive).
