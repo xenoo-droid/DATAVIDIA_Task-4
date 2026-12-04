@@ -1,0 +1,25 @@
+# data gambar dan hasil antara (tidak boleh masuk repo)
+dataset/
+val_mirip_uji/
+coco_*/
+kaggle_fondasi/
+alfa_*/
+kandidat_*
+
+# bobot model
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# arsip dan submission
+*.zip
+submission*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.onnx
+*.bin
+ckpt_*/
+penyerahan_*/
