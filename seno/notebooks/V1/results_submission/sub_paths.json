@@ -1,0 +1,17 @@
+{
+  "test_images": "/kaggle/input/datasets/haryosenoraihan/datavidia-task-4/test/test/images",
+  "sample_sub": "/kaggle/input/datasets/haryosenoraihan/datavidia-task-4/sample_submission.csv",
+  "ckpt": "/kaggle/input/notebooks/claratasya/datavidia-task-4-train-model/output_b/model_B_full.pt",
+  "ckpt_meta": {
+    "step": 9797,
+    "sumber_bobot": "ema",
+    "ukuran_mb": 408.4,
+    "total_steps": 9797,
+    "selesai": true,
+    "sesi_ke": 2,
+    "mode": "full"
+  },
+  "ambang_json": "/kaggle/input/notebooks/claratasya/datavidia-task-4-train-model/output_b/ambang.json",
+  "out_dir": "/kaggle/working/output_sub_b",
+  "out_csv": "/kaggle/working/submission.csv"
+}
