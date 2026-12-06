@@ -1,0 +1,19 @@
+{
+  "ambang_skor": {
+    "1": 0.4,
+    "2": 0.42,
+    "3": 0.42,
+    "4": 0.42
+  },
+  "ambang_sisa": 0.4,
+  "luas_minimum": {
+    "1": 100,
+    "2": 16,
+    "3": 16,
+    "4": 10
+  },
+  "infer_long_side": 1536,
+  "use_area_split_routing": true,
+  "area_thresh": 0.005,
+  "num_queries": 300
+}
